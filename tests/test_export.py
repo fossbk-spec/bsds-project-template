@@ -69,3 +69,14 @@ def test_trial_needs_synthetic(ready, tmp_path):
     assert not errors and "BẢN THỬ" in (path / "README.md").read_text(encoding="utf-8")
     edit(ready, "data/manifest.yml", "synthetic: true", "synthetic: false")
     assert ex.export(ready, tmp_path / "out2", trial=True)[0] is None
+
+
+def test_figures_path_works_in_export(ready, tmp_path):
+    import nbformat
+    cell = "import sys; sys.path.insert(0, '../src')\nfrom paths import FIGURES\n(FIGURES / 'a.txt').write_text('x')"
+    nb = nbformat.v4.new_notebook(cells=[nbformat.v4.new_code_cell(cell)])
+    nb.metadata["kernelspec"] = {"name": "python3", "display_name": "Python 3", "language": "python"}
+    nbformat.write(nb, ready / "notebooks/02.ipynb")
+    (ready / "reports/figures").mkdir(exist_ok=True)
+    path, errors = ex.export(ready, tmp_path / "out")
+    assert not errors, errors

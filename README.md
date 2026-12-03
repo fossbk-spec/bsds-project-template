@@ -53,5 +53,7 @@ Xem [CONTRIBUTING.md](CONTRIBUTING.md), [rubric](docs/RUBRIC.md) và [checklist 
 ## Chuyển dự án thành case study
 Điền `reports/case_study/`, rồi chạy `make export`. Script từ chối nếu thiếu: đồng ý công bố của mọi thành viên; dữ liệu được phép phân phối lại; `make check` mốc M4 đạt toàn bộ; giảng viên duyệt. Dự án không bắt buộc trở thành case study.
 
+Mã ghi hình và kết quả phải lấy đường dẫn từ `src/paths.py` (`FIGURES`, `REPORT`) để chạy được trong gói đã xuất.
+
 ## Giấy phép
 Mã nguồn của mẫu: MIT (`LICENSE`). Biểu mẫu và tài liệu: CC BY 4.0 (`LICENSE-docs`). Chi tiết: [LICENSE_NOTES.md](LICENSE_NOTES.md).
