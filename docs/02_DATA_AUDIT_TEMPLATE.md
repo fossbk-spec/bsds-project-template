@@ -1,5 +1,7 @@
 # 02. Kiểm toán dữ liệu
 
+> **VÍ DỤ** trên dữ liệu tổng hợp.
+
 | Mục đích | Đánh giá nguồn gốc, quyền sử dụng và chất lượng trước khi phân tích |
 |---|---|
 | Chuẩn đầu ra | CLO2 |
@@ -11,51 +13,51 @@ Thay mỗi `[ĐIỀN ...]` bằng nội dung. Mục không áp dụng ghi `Khôn
 
 **Danh mục dữ liệu** (tệp, định dạng, dung lượng, số bản ghi, số biến)
 
-[ĐIỀN M2: danh mục dữ liệu]
+hr_raw.csv (sinh bằng mã, không commit) và hr_agreement.csv; ba cột.
 
 **Nguồn gốc** (nơi thu thập, thời gian, cách lấy)
 
-[ĐIỀN M2: nguồn gốc]
+data/scripts/01_generate_synthetic.py, hạt giống 42.
 
 **Giấy phép và quyền phân phối lại** (giấy phép, DUA; khai cả trong data/manifest.yml)
 
-[ĐIỀN M2: giấy phép và quyền phân phối lại]
+Dữ liệu tổng hợp, CC0.
 
 **Tình trạng ẩn danh** (đã loại định danh nào, ai xác nhận)
 
-[ĐIỀN M2: tình trạng ẩn danh]
+Không có người thật; mã đối tượng là giả.
 
 ## FAIR
 
 **Findable** (định danh, DOI, mô tả)
 
-[ĐIỀN M2: findable]
+Nằm trong repo công khai của mẫu; chưa có DOI.
 
 **Accessible** (cách truy cập, điều kiện)
 
-[ĐIỀN M2: accessible]
+Tải qua Git.
 
 **Interoperable** (định dạng mở, đơn vị, từ điển biến)
 
-[ĐIỀN M2: interoperable]
+CSV UTF-8, đơn vị nhịp/phút.
 
 **Reusable** (siêu dữ liệu, điều kiện tái sử dụng)
 
-[ĐIỀN M2: reusable]
+Có từ điển dữ liệu, manifest, mã sinh.
 
 ## Chất lượng
 
 **Dữ liệu thiếu** (tỷ lệ theo biến, cơ chế MCAR, MAR, MNAR và căn cứ)
 
-[ĐIỀN M2: dữ liệu thiếu]
+Không có giá trị thiếu theo thiết kế mô phỏng.
 
 **Ngoại lai và lỗi thiết bị** (cách phát hiện và quyết định xử lý)
 
-[ĐIỀN M2: ngoại lai và lỗi thiết bị]
+Loại giá trị ngoài 30–220 nhịp/phút (lỗi cài có chủ đích).
 
 **Nhật ký làm sạch** (mỗi quy tắc, số bản ghi bị ảnh hưởng)
 
-[ĐIỀN M3: nhật ký làm sạch]
+notebooks/01_cleaning.ipynb đếm bản ghi trùng và ngoài khoảng.
 
 ## Tiêu chí đạt
 

@@ -6,3 +6,5 @@ Bản ký lưu ngoài repo.
 
 | Mã thành viên | Đồng ý công bố công khai (Có/Không) | Ghi công (Tên/Ẩn danh) | Tên ghi công | Ngày | Nơi lưu bản ký |
 |---|---|---|---|---|---|
+| TV1 | Có | Ẩn danh | | 2026-12-03 | Thành viên giả định, không có bản ký |
+| TV2 | Có | Ẩn danh | | 2026-12-03 | Thành viên giả định, không có bản ký |

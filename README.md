@@ -1,4 +1,6 @@
-# [ĐIỀN M2: tên dự án]
+# VÍ DỤ: Đồng thuận nhịp tim giữa cảm biến đeo và ECG
+
+> **Nhánh `example`.** Dự án minh hoạ trên **dữ liệu tổng hợp**, thành viên giả định, chưa được giảng viên duyệt. Không nộp lại làm bài của nhóm.
 
 Mẫu dự án học phần **Thống kê Y sinh và Khoa học Dữ liệu (BSDS)**.
 
@@ -7,15 +9,15 @@ Mẫu dự án học phần **Thống kê Y sinh và Khoa học Dữ liệu (BSD
 > Sau khi tạo repo nhóm, xoá khối hướng dẫn này và thay tiêu đề.
 
 ## 1. Mục tiêu dự án
-[ĐIỀN M2: bài toán y sinh và câu hỏi nghiên cứu chính]
+Lúc nghỉ, cảm biến đeo đồng thuận với ECG đến mức nào? (Chương 3)
 
 ## 2. Mô tả dữ liệu
-[ĐIỀN M2: nguồn gốc, cỡ mẫu, biến chính, giấy phép]
+Dữ liệu tổng hợp, 60 đối tượng sau làm sạch; mã đối tượng, nhịp tim theo ECG và cảm biến đeo; CC0.
 
 ## 3. Quy trình làm việc
 Dữ liệu thô → `notebooks/01_cleaning` → `02_eda` → `03_inference` → `reports/`.
 
-[ĐIỀN M3: mô tả các bước riêng của nhóm]
+Sinh dữ liệu, làm sạch, vẽ Bland–Altman, ước lượng ICC, sinh báo cáo và sổ tuyên bố từ mã.
 
 ## 4. Cài đặt và thực thi
 Cần Python 3.12 trở lên, Git và `make`.
@@ -33,7 +35,7 @@ make export              # xuất case study (cần đủ điều kiện, xem d�
 Kết quả mỗi mục kiểm tra là `ĐẠT`, `LỖI` hoặc `CHƯA KIỂM TRA`. Nếu GitHub Actions không chạy được, chạy `make check` ở máy và dán kết quả vào PR.
 
 ## 5. Giới hạn của nghiên cứu
-[ĐIỀN M4: cỡ mẫu, sai lệch dữ liệu, phạm vi áp dụng]
+Dữ liệu mô phỏng, chỉ lúc nghỉ, một cặp mỗi người; không đánh giá thiết bị thật.
 
 ---
 

@@ -1,5 +1,7 @@
 # 04. Kế hoạch tái lập
 
+> **VÍ DỤ** trên dữ liệu tổng hợp.
+
 | Mục đích | Bảo đảm người khác chạy lại được từ dữ liệu thô |
 |---|---|
 | Chuẩn đầu ra | CLO6 |
@@ -11,29 +13,29 @@ Thay mỗi `[ĐIỀN ...]` bằng nội dung. Mục không áp dụng ghi `Khôn
 
 **Quy ước nhánh và commit** (theo CONTRIBUTING hoặc quy ước riêng)
 
-[ĐIỀN M2: quy ước nhánh và commit]
+Theo CONTRIBUTING.md.
 
 **Môi trường** (phiên bản Python, tệp khoá phiên bản)
 
-[ĐIỀN M2: môi trường]
+Python 3.13, requirements.txt ghim phiên bản.
 
 **Từ điển dữ liệu** (vị trí và người cập nhật; xem data/data_dictionary.csv)
 
-[ĐIỀN M2: từ điển dữ liệu]
+data/data_dictionary.csv.
 
 ## Thực thi
 
 **Trình tự chạy** (lệnh và notebook theo thứ tự)
 
-[ĐIỀN M2: trình tự chạy]
+make setup; make data; make analysis; make check.
 
 **Hạt giống ngẫu nhiên** (mặc định 42)
 
-[ĐIỀN M2: hạt giống ngẫu nhiên]
+42.
 
 **Kết quả chạy lại trên máy sạch** (ai chạy, ngày, kết quả, khác biệt)
 
-[ĐIỀN M3: kết quả chạy lại trên máy sạch]
+make check chạy lại script và notebook trên bản sao tạm. Chưa chạy trên máy khác.
 
 ## Tiêu chí đạt
 

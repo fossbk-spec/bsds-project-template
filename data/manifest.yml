@@ -1,7 +1,6 @@
-datasets: []
-# Ví dụ một mục:
-# - file: data/processed/ten_tep.csv
-#   source: "nơi lấy"
-#   license: "CC BY 4.0"
-#   redistributable: false
-#   synthetic: false
+datasets:
+- file: data/processed/hr_agreement.csv
+  source: "Tổng hợp bằng data/scripts/01_generate_synthetic.py"
+  license: "CC0 1.0"
+  redistributable: true
+  synthetic: true

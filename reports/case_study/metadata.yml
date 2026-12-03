@@ -1,10 +1,10 @@
-slug: ""                 # chữ thường, số, gạch dưới
-chapter: 0               # 1-13
-title: ""
-clo: []
-methods: []
-difficulty: ""           # cơ bản | trung bình | nâng cao
-duration_minutes: 0
-approval:                # giảng viên điền sau khi duyệt
+slug: dong_thuan_nhip_tim
+chapter: 3
+title: "Đồng thuận nhịp tim giữa cảm biến đeo và ECG"
+clo: [CLO2, CLO6]
+methods: ["Bland-Altman", "ICC"]
+difficulty: cơ bản
+duration_minutes: 120
+approval:
   instructor: ""
   date: ""

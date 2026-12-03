@@ -1,5 +1,7 @@
 # 08. Tổng kết và bài học
 
+> **VÍ DỤ** trên dữ liệu tổng hợp.
+
 | Mục đích | Nhìn lại quá trình |
 |---|---|
 | Chuẩn đầu ra | CLO6, CLO7 |
@@ -11,15 +13,15 @@ Thay mỗi `[ĐIỀN ...]` bằng nội dung. Mục không áp dụng ghi `Khôn
 
 **Khó khăn và cách vượt qua** (ví dụ cụ thể)
 
-[ĐIỀN M4: khó khăn và cách vượt qua]
+Dữ liệu thô có bản ghi trùng và giá trị phi lý; xử lý bằng quy tắc trong mã.
 
 **Quyết định sẽ làm khác** (và lý do)
 
-[ĐIỀN M4: quyết định sẽ làm khác]
+Mô phỏng nhiều lần đo mỗi người để phân tích đo lặp.
 
 **Hướng phát triển** (dữ liệu, phân tích, ứng dụng)
 
-[ĐIỀN M4: hướng phát triển]
+Thêm điều kiện vận động và phân nhóm.
 
 ## Tiêu chí đạt
 
