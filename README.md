@@ -29,7 +29,7 @@ make check               # kiểm tra theo mốc ghi trong project.yml
 make check M=M4          # kiểm tra theo mốc chỉ định
 ```
 
-(Các lệnh `make` được bổ sung cùng bộ công cụ kiểm tra.)
+Kết quả mỗi mục kiểm tra là `ĐẠT`, `LỖI` hoặc `CHƯA KIỂM TRA`. Nếu GitHub Actions không chạy được, chạy `make check` ở máy và dán kết quả vào PR.
 
 ## 5. Giới hạn của nghiên cứu
 [ĐIỀN M4: cỡ mẫu, sai lệch dữ liệu, phạm vi áp dụng]
