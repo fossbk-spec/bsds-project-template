@@ -16,6 +16,6 @@ jobs:
       - run: make setup
       - run: make test
       - name: Kiểm tra dự án
-        # Repo mẫu còn trường trống nên không chặn; repo nhóm nên xoá dòng continue-on-error.
-        continue-on-error: ${{ github.event.repository.is_template }}
+        # Chỉ repo mẫu (còn trường trống) được phép lỗi ở bước này; repo nhóm bị chặn như thường.
+        continue-on-error: ${{ github.repository == 'fossbk-spec/bsds-project-template' }}
         run: make check
