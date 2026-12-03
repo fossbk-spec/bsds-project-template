@@ -9,4 +9,4 @@ Mỗi kết luận quan trọng là một dòng trong `claim_register.csv`.
 | evidence_path | Đường dẫn trong repo tới bằng chứng; có thể thêm `#phần` |
 | effect_or_ci_or_level | Cỡ hiệu ứng, khoảng tin cậy hoặc mức bằng chứng. Bắt buộc |
 | p_value | Bổ sung, không thay cho cột trên |
-| author, reviewer | Mã thành viên; hai người khác nhau |
+| author, reviewer | Mã thành viên; hai người khác nhau. Nhóm một người ghi cùng một mã (tự rà soát, giảng viên kiểm tra) |

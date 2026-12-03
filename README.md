@@ -5,7 +5,7 @@ Mẫu dự án học phần **Thống kê Y sinh và Khoa học Dữ liệu (BSD
 > ### Mới bắt đầu? Đọc [QUICKSTART.md](QUICKSTART.md)
 > Việc theo từng mốc: [M1](docs/milestones/M1.md) · [M2](docs/milestones/M2.md) · [M3](docs/milestones/M3.md) · [M4](docs/milestones/M4.md) | [Lỗi thường gặp](docs/FAQ.md) | [Dự án ví dụ](https://github.com/fossbk-spec/bsds-project-template/tree/example)
 >
-> Tạo repo nhóm bằng **Use this template**, chọn **Private**. **Không đưa dữ liệu bệnh nhân, thông tin cá nhân, dữ liệu có thoả thuận truy cập hoặc khoá bí mật lên GitHub.**
+> Tạo repo nhóm bằng **Use this template**, đặt tên `bsds-<mã lớp>-nhom<hai chữ số>`, chọn **Private**, mời bạn cùng nhóm và giảng viên (`fossbk-spec`). Đến hạn, giảng viên lấy phiên bản trên `main`. **Không đưa dữ liệu bệnh nhân, thông tin cá nhân, dữ liệu có thoả thuận truy cập hoặc khoá bí mật lên GitHub.**
 > Sau khi tạo repo nhóm, xoá khối này và thay tiêu đề.
 
 ## 1. Mục tiêu dự án
@@ -43,8 +43,8 @@ Kết quả mỗi mục kiểm tra là `ĐẠT`, `LỖI` hoặc `CHƯA KIỂM TR
 |---|---|---|
 | M1 | 4 | `01` bản ý tưởng |
 | M2 | 8 | `01`, `02`, `03`, `05`, kế hoạch `04`, sàng lọc đạo đức `07` phần A |
-| M3 | 12 | Cập nhật `04`, `05`; nháp `06`; phát hành `v0.5.0` |
-| M4 | 15 | `06`, `07` đầy đủ, `08`, khai báo AI, sổ tuyên bố; phát hành `v1.0.0` |
+| M3 | 12 | Cập nhật `04`, `05`; nháp `06` |
+| M4 | 15 | `06`, `07` đầy đủ, `08`, khai báo AI, sổ tuyên bố |
 
 Trường cần điền có dạng `[ĐIỀN Mx: ...]`, trong đó `Mx` là mốc phải hoàn thành. Mục không áp dụng ghi `Không áp dụng — <lý do>`.
 

@@ -86,6 +86,7 @@ def check_claims(root, ms):
     if not rows:
         return (FAIL, ["sổ tuyên bố trống"]) if LEVEL[ms] >= 3 else (SKIP, ["sổ tuyên bố trống"])
     errors, seen = [], set()
+    solo = member_count(root) == 1
     for i, r in enumerate(rows, 2):
         v = {k: (r.get(k) or "").strip() for k in ["claim_id", "claim", "evidence_path", "effect_or_ci_or_level", "author", "reviewer"]}
         tag = v["claim_id"] or f"dòng {i}"
@@ -98,9 +99,17 @@ def check_claims(root, ms):
             target = (root / path).resolve()
             if not target.is_relative_to(root.resolve()) or not target.is_file():
                 errors.append(f"{tag}: không tìm thấy bằng chứng {path}")
-        if v["author"] and v["author"] == v["reviewer"]:
+        if not solo and v["author"] and v["author"] == v["reviewer"]:
             errors.append(f"{tag}: người rà soát trùng tác giả")
-    return result(errors)
+    return result(errors, *(["nhóm một người: tuyên bố tự rà soát, giảng viên cần kiểm tra"] if solo else []))
+
+
+def member_count(root):
+    import yaml
+    try:
+        return len(yaml.safe_load(read(root / "project.yml"))["members"])
+    except (OSError, KeyError, TypeError, yaml.YAMLError):
+        return 0
 
 
 def find_dois(text):
