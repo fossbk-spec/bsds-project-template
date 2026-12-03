@@ -1,5 +1,7 @@
 # 08. Tổng kết và bài học
 
+> Ví dụ đã điền: [08_PROJECT_REFLECTION_TEMPLATE.md](https://github.com/fossbk-spec/bsds-project-template/blob/example/docs/08_PROJECT_REFLECTION_TEMPLATE.md)
+
 | Mục đích | Nhìn lại quá trình |
 |---|---|
 | Chuẩn đầu ra | CLO6, CLO7 |

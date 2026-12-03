@@ -3,7 +3,7 @@
 Đóng issue: #
 
 ## Kiểm chứng
-Dán kết quả `make check`:
+Dán kết quả `python run.py check`:
 
 ```
 ```

@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Sinh reports/progress/STATUS.md."""
-import csv, datetime, json, subprocess
+import csv, datetime, json, subprocess, sys
 from pathlib import Path
 from check_project import FILES, LEVEL, PLACEHOLDER, current_milestone, read
 
 root = Path(__file__).resolve().parents[1]
+for stream in (sys.stdout, sys.stderr):
+    stream.reconfigure(encoding="utf-8", errors="replace")
 ms = current_milestone(root)
 out = [f"# Trạng thái dự án", "", f"Sinh ngày {datetime.date.today()}. Mốc hiện tại: **{ms}**.", "",
        "## Trường phải điền đến mốc hiện tại", "", "| Tệp | Còn lại |", "|---|---|"]
@@ -20,7 +22,7 @@ with open(root / "claims/claim_register.csv", newline="", encoding="utf-8-sig") 
 for kind, label in (("issue", "Issue đang mở"), ("pr", "PR đang mở")):
     out += ["", f"## {label}", ""]
     try:
-        r = subprocess.run(["gh", kind, "list", "--limit", "100", "--json", "number,title"], cwd=root, capture_output=True, text=True, timeout=30)
+        r = subprocess.run(["gh", kind, "list", "--limit", "100", "--json", "number,title"], cwd=root, capture_output=True, text=True, encoding="utf-8", timeout=30)
         if r.returncode:
             raise RuntimeError
         items = json.loads(r.stdout)

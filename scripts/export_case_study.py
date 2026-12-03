@@ -143,6 +143,8 @@ def main():
     ap.add_argument("--out", default="export/labs_chuyen_de")
     ap.add_argument("--trial", action="store_true", help="bản thử, chỉ cho dữ liệu tổng hợp")
     a = ap.parse_args()
+    for stream in (sys.stdout, sys.stderr):
+        stream.reconfigure(encoding="utf-8", errors="replace")
     path, errors = export(Path(a.root).resolve(), a.out, a.trial)
     if errors:
         print("TỪ CHỐI XUẤT:")

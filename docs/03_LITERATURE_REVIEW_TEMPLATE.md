@@ -1,5 +1,7 @@
 # 03. Tổng quan y văn
 
+> Ví dụ đã điền: [03_LITERATURE_REVIEW_TEMPLATE.md](https://github.com/fossbk-spec/bsds-project-template/blob/example/docs/03_LITERATURE_REVIEW_TEMPLATE.md)
+
 | Mục đích | Tổng hợp bằng chứng với trích dẫn đã kiểm chứng |
 |---|---|
 | Chuẩn đầu ra | CLO1, CLO7 |

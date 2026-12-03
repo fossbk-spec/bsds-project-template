@@ -1,5 +1,7 @@
 # 04. Kế hoạch tái lập
 
+> Ví dụ đã điền: [04_REPRODUCIBILITY_PLAN_TEMPLATE.md](https://github.com/fossbk-spec/bsds-project-template/blob/example/docs/04_REPRODUCIBILITY_PLAN_TEMPLATE.md)
+
 | Mục đích | Bảo đảm người khác chạy lại được từ dữ liệu thô |
 |---|---|
 | Chuẩn đầu ra | CLO6 |

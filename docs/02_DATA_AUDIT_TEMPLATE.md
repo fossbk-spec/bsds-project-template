@@ -1,5 +1,7 @@
 # 02. Kiểm toán dữ liệu
 
+> Ví dụ đã điền: [02_DATA_AUDIT_TEMPLATE.md](https://github.com/fossbk-spec/bsds-project-template/blob/example/docs/02_DATA_AUDIT_TEMPLATE.md)
+
 | Mục đích | Đánh giá nguồn gốc, quyền sử dụng và chất lượng trước khi phân tích |
 |---|---|
 | Chuẩn đầu ra | CLO2 |
