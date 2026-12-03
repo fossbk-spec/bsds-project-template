@@ -1,0 +1,21 @@
+name: check
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: make setup
+      - run: make test
+      - name: Kiểm tra dự án
+        # Repo mẫu còn trường trống nên không chặn; repo nhóm nên xoá dòng continue-on-error.
+        continue-on-error: ${{ github.event.repository.is_template }}
+        run: make check
