@@ -1,7 +1,7 @@
 PY := .venv/bin/python
 M ?=
 
-.PHONY: setup data analysis report check test
+.PHONY: setup data analysis report check test export
 
 setup:
 	python3 -m venv .venv
@@ -21,3 +21,6 @@ check:
 
 test:
 	$(PY) -m pytest -q tests
+
+export:
+	$(PY) scripts/export_case_study.py

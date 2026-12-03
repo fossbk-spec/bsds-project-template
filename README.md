@@ -18,7 +18,7 @@ Dữ liệu thô → `notebooks/01_cleaning` → `02_eda` → `03_inference` →
 [ĐIỀN M3: mô tả các bước riêng của nhóm]
 
 ## 4. Cài đặt và thực thi
-Cần Python 3.11 trở lên, Git và `make`.
+Cần Python 3.12 trở lên, Git và `make`.
 
 ```bash
 make setup               # tạo .venv và cài thư viện
@@ -27,6 +27,7 @@ make analysis            # chạy notebook theo thứ tự
 make report              # sinh báo cáo tiến độ
 make check               # kiểm tra theo mốc ghi trong project.yml
 make check M=M4          # kiểm tra theo mốc chỉ định
+make export              # xuất case study (cần đủ điều kiện, xem dưới)
 ```
 
 Kết quả mỗi mục kiểm tra là `ĐẠT`, `LỖI` hoặc `CHƯA KIỂM TRA`. Nếu GitHub Actions không chạy được, chạy `make check` ở máy và dán kết quả vào PR.
@@ -48,6 +49,11 @@ Kết quả mỗi mục kiểm tra là `ĐẠT`, `LỖI` hoặc `CHƯA KIỂM TR
 Trường cần điền có dạng `[ĐIỀN Mx: ...]`, trong đó `Mx` là mốc phải hoàn thành. Mục không áp dụng ghi `Không áp dụng — <lý do>`.
 
 Xem [CONTRIBUTING.md](CONTRIBUTING.md), [rubric](docs/RUBRIC.md) và [checklist nộp bài](docs/SUBMISSION_CHECKLIST.md).
+
+## Chuyển dự án thành case study
+Điền `reports/case_study/`, rồi chạy `make export`. Script từ chối nếu thiếu: đồng ý công bố của mọi thành viên; dữ liệu được phép phân phối lại; `make check` mốc M4 đạt toàn bộ; giảng viên duyệt. Dự án không bắt buộc trở thành case study.
+
+Mã ghi hình và kết quả phải lấy đường dẫn từ `src/paths.py` (`FIGURES`, `REPORT`) để chạy được trong gói đã xuất.
 
 ## Giấy phép
 Mã nguồn của mẫu: MIT (`LICENSE`). Biểu mẫu và tài liệu: CC BY 4.0 (`LICENSE-docs`). Chi tiết: [LICENSE_NOTES.md](LICENSE_NOTES.md).
