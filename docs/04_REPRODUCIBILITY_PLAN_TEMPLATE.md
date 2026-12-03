@@ -39,7 +39,7 @@ Thay mỗi `[ĐIỀN ...]` bằng nội dung. Mục không áp dụng ghi `Khôn
 
 ## Tiêu chí đạt
 
-- Một thành viên không viết mã chạy lại được.
+- Chạy lại được trên môi trường mới; nhóm từ 2 người thì do người không viết mã thực hiện.
 
 ## Lỗi thường gặp
 

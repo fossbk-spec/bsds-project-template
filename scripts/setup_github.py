@@ -13,10 +13,10 @@ ISSUES = [
     ("05 Kế hoạch phân tích thống kê", 2, "analysis", "docs/05_STATISTICAL_ANALYSIS_PLAN.md"),
     ("07A Sàng lọc đạo đức", 2, "ethics", "docs/07_ETHICAL_REVIEW_TEMPLATE.md"),
     ("06 Đánh giá kết quả: bản nháp", 3, "analysis", "docs/06_MODEL_EVALUATION_TEMPLATE.md"),
-    ("Phát hành v0.5.0", 3, "repro", "docs/milestones/M3.md"),
+    ("Chốt bài giữa tiến độ trên main", 3, "repro", "docs/milestones/M3.md"),
     ("07B Đánh giá đạo đức đầy đủ", 4, "ethics", "docs/07_ETHICAL_REVIEW_TEMPLATE.md"),
     ("08 Tổng kết", 4, "report", "docs/08_PROJECT_REFLECTION_TEMPLATE.md"),
-    ("Báo cáo cuối và phát hành v1.0.0", 4, "report", "docs/milestones/M4.md"),
+    ("Báo cáo cuối: chốt bài trên main", 4, "report", "docs/milestones/M4.md"),
 ]
 
 

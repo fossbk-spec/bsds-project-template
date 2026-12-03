@@ -76,3 +76,12 @@ def test_blank_template_reports_missing(blank):
     r = cp.run_checks(blank, "M1", offline=True, skip_notebooks=True)
     if cp.PLACEHOLDER.search((blank / "README.md").read_text(encoding="utf-8")):
         assert r[0][1] == cp.FAIL
+
+
+def test_solo_group_may_self_review(blank):
+    import check_project as cp
+    (blank / "claims/claim_register.csv").write_text(
+        "claim_id,claim,evidence_path,effect_or_ci_or_level,p_value,author,reviewer\nC01,x,README.md,mo ta,,TV1,TV1\n", encoding="utf-8")
+    assert cp.check_claims(blank, "M3")[0] == cp.FAIL
+    (blank / "project.yml").write_text("milestone: M3\nmembers:\n  - id: TV1\n", encoding="utf-8")
+    assert cp.check_claims(blank, "M3")[0] == cp.OK

@@ -1,5 +1,9 @@
 # Quy trình làm việc nhóm
 
+**Nhóm 1–2 người:** được commit thẳng vào `main`; Issue và Pull Request không bắt buộc. Vẫn chạy `python run.py check` trước hạn nộp.
+
+**Nhóm từ 3 người:** làm theo các bước dưới đây.
+
 1. Mỗi đầu việc là một **Issue**, có người phụ trách và milestone.
 2. Tạo nhánh từ `main`: `<loai>/<so-issue>-<mo-ta-ngan>`, ví dụ `data/12-lam-sach`.
 3. Commit nhỏ, thông điệp nêu rõ việc đã làm. Thêm tệp theo tên, không dùng `git add -A` khi chưa xem `git status`.

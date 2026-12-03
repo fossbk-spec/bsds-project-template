@@ -1,4 +1,4 @@
-# Checklist trước khi phát hành `v1.0.0`
+# Checklist trước khi nộp bài cuối
 
 - [ ] Giảng viên có quyền truy cập repo; đủ các thư mục chuẩn.
 - [ ] README đủ 5 mục, đã chạy thử trên máy sạch.
@@ -10,4 +10,4 @@
 - [ ] Mỗi kết luận có dòng trong sổ tuyên bố, người rà soát khác tác giả.
 - [ ] Không có dữ liệu nhận diện được, khoá bí mật trong repo và lịch sử Git.
 - [ ] `python run.py check M4` không còn `LỖI`; mục `CHƯA KIỂM TRA` đã giải thích.
-- [ ] Đã tạo GitHub Release `v1.0.0`.
+- [ ] Bài đã nằm trên nhánh `main` (GitHub Release `v1.0.0` không bắt buộc).
