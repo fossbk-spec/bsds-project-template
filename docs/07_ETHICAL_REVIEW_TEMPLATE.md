@@ -1,5 +1,7 @@
 # 07. Đánh giá đạo đức
 
+> Ví dụ đã điền: [07_ETHICAL_REVIEW_TEMPLATE.md](https://github.com/fossbk-spec/bsds-project-template/blob/example/docs/07_ETHICAL_REVIEW_TEMPLATE.md)
+
 | Mục đích | Sàng lọc sớm quyền dùng dữ liệu, rồi đánh giá đầy đủ |
 |---|---|
 | Chuẩn đầu ra | CLO7 |

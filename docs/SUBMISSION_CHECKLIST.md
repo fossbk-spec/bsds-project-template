@@ -9,5 +9,5 @@
 - [ ] Khai báo AI và nhật ký prompt hoàn chỉnh.
 - [ ] Mỗi kết luận có dòng trong sổ tuyên bố, người rà soát khác tác giả.
 - [ ] Không có dữ liệu nhận diện được, khoá bí mật trong repo và lịch sử Git.
-- [ ] `make check M=M4` không còn `LỖI`; mục `CHƯA KIỂM TRA` đã giải thích.
+- [ ] `python run.py check M4` không còn `LỖI`; mục `CHƯA KIỂM TRA` đã giải thích.
 - [ ] Đã tạo GitHub Release `v1.0.0`.

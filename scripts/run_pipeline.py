@@ -4,6 +4,8 @@ import subprocess, sys
 from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
+for stream in (sys.stdout, sys.stderr):
+    stream.reconfigure(encoding="utf-8", errors="replace")
 if sys.argv[1] == "data":
     for s in sorted((root / "data/scripts").glob("*.py")):
         print("chạy", s.name)

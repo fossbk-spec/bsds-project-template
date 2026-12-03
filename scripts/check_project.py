@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Kiểm tra dự án theo mốc. Mỗi mục: ĐẠT, LỖI hoặc CHƯA KIỂM TRA."""
-import argparse, csv, re, shutil, subprocess, sys, tempfile, urllib.error, urllib.parse, urllib.request
+import argparse, csv, os, re, shutil, subprocess, sys, tempfile, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 OK, FAIL, SKIP = "ĐẠT", "LỖI", "CHƯA KIỂM TRA"
@@ -216,7 +216,7 @@ def check_notebooks(root, ms, skip=False):
         work = Path(tmp) / "p"
         shutil.copytree(root, work, ignore=shutil.ignore_patterns(".venv", ".git", "export", "__pycache__"))
         for s in sorted((work / "data/scripts").glob("*.py")):
-            r = subprocess.run([sys.executable, str(s)], cwd=work, capture_output=True, text=True, timeout=600)
+            r = subprocess.run([sys.executable, str(s)], cwd=work, capture_output=True, text=True, encoding="utf-8", errors="replace", env={**os.environ, "PYTHONUTF8": "1"}, timeout=600)
             if r.returncode:
                 return FAIL, [f"{s.name}: {r.stderr.strip().splitlines()[-1] if r.stderr.strip() else 'lỗi'}"]
         for b in books:
@@ -230,6 +230,18 @@ def check_notebooks(root, ms, skip=False):
 
 CHECKS = ["1. Cấu trúc và biểu mẫu", "2. README đủ 5 mục", "3. Từ điển dữ liệu và manifest", "4. Sổ tuyên bố",
           "5. DOI", "6. Quét dữ liệu nhạy cảm", "7. Khai báo AI và nhật ký prompt", "8. Notebook chạy sạch"]
+
+
+FIXES = [
+    "mở tệp được nêu, tìm [ĐIỀN và thay cả cụm trong ngoặc vuông; xem docs/milestones/",
+    "giữ đủ 5 tiêu đề trong README: Mục tiêu, Mô tả dữ liệu, Quy trình, Cài đặt, Giới hạn",
+    "đặt CSV sạch trong data/processed/, mô tả mọi cột ở data/data_dictionary.csv, khai tệp ở data/manifest.yml",
+    "thêm dòng vào claims/claim_register.csv; xem claims/README.md",
+    "ghi DOI vào docs/03 hoặc reports/final_report.md; thử mở https://doi.org/<DOI>",
+    "xoá thông tin nêu trên; khoá bí mật phải thu hồi trước; xem docs/FAQ.md",
+    "điền docs/AI_USAGE_DECLARATION.md và prompts/PROMPT_LOG.md; không dùng AI thì ghi câu mẫu, xem docs/milestones/M1.md",
+    "chạy python run.py setup, python run.py data, rồi sửa ô mã báo lỗi",
+]
 
 
 def run_checks(root, ms, offline=False, skip_notebooks=False):
@@ -260,15 +272,19 @@ def main():
     ap.add_argument("--strict", action="store_true", help="CHƯA KIỂM TRA cũng tính là không đạt")
     a = ap.parse_args()
     root = Path(a.root).resolve()
+    for stream in (sys.stdout, sys.stderr):
+        stream.reconfigure(encoding="utf-8", errors="replace")
     ms = a.milestone or current_milestone(root)
     results = run_checks(root, ms, a.offline, a.skip_notebooks)
     print(f"Kiểm tra theo mốc {ms}\n")
-    for name, status, notes in results:
+    for i, (name, status, notes) in enumerate(results):
         print(f"[{status}] {name}")
         for n in notes[:30]:
             print(f"    - {n}")
         if len(notes) > 30:
             print(f"    ... và {len(notes) - 30} dòng khác")
+        if status != OK:
+            print(f"    Cách sửa: {FIXES[i]}")
     count = {s: sum(r[1] == s for r in results) for s in (OK, FAIL, SKIP)}
     print("\n" + ", ".join(f"{k}: {v}" for k, v in count.items()))
     return 1 if count[FAIL] or (a.strict and count[SKIP]) else 0

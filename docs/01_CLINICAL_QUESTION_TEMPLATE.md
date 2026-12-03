@@ -1,5 +1,7 @@
 # 01. Câu hỏi lâm sàng
 
+> Ví dụ đã điền: [01_CLINICAL_QUESTION_TEMPLATE.md](https://github.com/fossbk-spec/bsds-project-template/blob/example/docs/01_CLINICAL_QUESTION_TEMPLATE.md)
+
 | Mục đích | Chuyển vấn đề y sinh thành câu hỏi trả lời được |
 |---|---|
 | Chuẩn đầu ra | CLO1 |

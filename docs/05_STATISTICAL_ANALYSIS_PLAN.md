@@ -1,5 +1,7 @@
 # 05. Kế hoạch phân tích thống kê (SAP)
 
+> Ví dụ đã điền: [05_STATISTICAL_ANALYSIS_PLAN.md](https://github.com/fossbk-spec/bsds-project-template/blob/example/docs/05_STATISTICAL_ANALYSIS_PLAN.md)
+
 | Mục đích | Định trước phân tích để tránh p-hacking |
 |---|---|
 | Chuẩn đầu ra | CLO3, CLO4, CLO5 |
