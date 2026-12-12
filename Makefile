@@ -2,9 +2,9 @@
 PYTHON ?= python3
 M ?=
 
-.PHONY: setup data analysis report check test export
+.PHONY: setup data analysis report check test export hygiene
 
-setup data analysis report test export:
+setup data analysis report test export hygiene:
 	$(PYTHON) run.py $@
 
 check:
