@@ -27,6 +27,7 @@ python run.py setup       # cài đặt, chạy một lần
 python run.py data        # lấy hoặc sinh dữ liệu
 python run.py analysis    # chạy notebook theo thứ tự
 python run.py check       # kiểm tra theo mốc trong project.yml; thêm M1..M4 để chọn mốc
+python run.py hygiene     # kiểm tra nhanh, không cần cài đặt: PDF, dữ liệu thô, khoá, lời giải
 python run.py report      # sinh báo cáo tiến độ
 ```
 
@@ -48,7 +49,7 @@ Kết quả mỗi mục kiểm tra là `ĐẠT`, `LỖI` hoặc `CHƯA KIỂM TR
 
 Trường cần điền có dạng `[ĐIỀN Mx: ...]`, trong đó `Mx` là mốc phải hoàn thành. Mục không áp dụng ghi `Không áp dụng — <lý do>`.
 
-Xem [CONTRIBUTING.md](CONTRIBUTING.md), [rubric](docs/RUBRIC.md) và [checklist nộp bài](docs/SUBMISSION_CHECKLIST.md).
+Xem [CONTRIBUTING.md](CONTRIBUTING.md), [rubric](docs/RUBRIC.md), [checklist nộp bài](docs/SUBMISSION_CHECKLIST.md) và [chính sách sử dụng AI](docs/AI_POLICY.md). Công cụ AI dùng trong repo theo [AGENTS.md](AGENTS.md).
 
 ## Chuyển dự án thành case study
 Điền `reports/case_study/`, rồi chạy `python run.py export`. Script từ chối nếu thiếu: đồng ý công bố của mọi thành viên; dữ liệu được phép phân phối lại; `python run.py check M4` đạt toàn bộ; giảng viên duyệt. Dự án không bắt buộc trở thành case study.

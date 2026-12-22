@@ -9,6 +9,7 @@
   python run.py github [--dry-run]  tạo nhãn, milestone, issue trên GitHub
   python run.py export           xuất case study
   python run.py test             chạy test của bộ công cụ
+  python run.py hygiene          kiểm tra nhanh PDF, dữ liệu thô, khoá, lời giải (không cần cài đặt)
 """
 import os, subprocess, sys
 from pathlib import Path
@@ -27,13 +28,15 @@ def main(argv):
     for stream in (sys.stdout, sys.stderr):
         stream.reconfigure(encoding="utf-8", errors="replace")
     cmd, rest = (argv[0], argv[1:]) if argv else ("help", [])
-    commands = ("setup", "check", "data", "analysis", "report", "github", "export", "test")
+    commands = ("setup", "check", "data", "analysis", "report", "github", "export", "test", "hygiene")
     if cmd not in commands:
         print(__doc__)
         return 0 if cmd in ("help", "-h", "--help") else 2
     if sys.version_info < (3, 12):
         print(f"Cần Python 3.12 trở lên, máy đang dùng {sys.version.split()[0]}. Cài bản mới tại https://www.python.org/downloads/")
         return 2
+    if cmd == "hygiene":  # chỉ cần Python, chạy được trước setup
+        return call(sys.executable, "scripts/check_hygiene.py", *rest)
     if cmd == "github":  # chỉ cần Python và gh
         return call(sys.executable, "scripts/setup_github.py", *rest)
     if cmd == "setup":
